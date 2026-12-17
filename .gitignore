@@ -1,0 +1,32 @@
+# --- python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- node ---
+node_modules/
+dist/
+*.local
+
+# --- environment ---
+.env
+.env.*
+!.env.example
+
+# --- data / db ---
+# Synthetic CSVs are committed; the generated database is not.
+*.db
+*.sqlite3
+
+# --- design sync ---
+.stitch/designs/
+
+# --- os / editor ---
+.DS_Store
+.idea/
+.vscode/
